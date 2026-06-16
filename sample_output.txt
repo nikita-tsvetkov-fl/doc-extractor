@@ -1,0 +1,17 @@
+### doc_extractor.py sample_input.docx
+Техническое задание
+Заказчик: ООО «Пример». Срок: 5 рабочих дней.
+Цель: автоматизировать выгрузку отчётов из 1С в Excel.
+Этап	Результат
+1. Парсер	CSV выгрузка
+
+### doc_extractor.py sample_input.xlsx
+# Лист: Прайс
+Товар	Цена	Кол-во
+Кабель USB-C	350	12
+Адаптер 65W	1290	5
+
+### doc_extractor.py sample_scan.png   (OCR)
+Invoice #2026-118
+Total: 1540 USDT
+Due: 2026-06-20
